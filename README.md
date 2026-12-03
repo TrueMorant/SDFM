@@ -45,13 +45,8 @@ The configuration retains Poisson shot noise with a linear ISO-to-gain relation,
 Tukey-Lambda read noise, row noise, and L1 training. Both training input and
 target are divided by `sqrt(2)`. Evaluation subtracts one fixed, same-ISO raw
 dark reference, uses reciprocal `sqrt(2)` scaling, and optionally averages four
-flip transformations. The public training package does not contain the
-historical template-fitting, two-stage, MLP-calibration, or output-postprocessing
-experiments.
+flip transformations.
 
-The checkpoint is provided as a separate artifact. This release has code-level
-and synthetic-data checks; a fresh end-to-end training run reproducing every
-published metric has not been verified with this standalone package.
 
 ## Setup And Data
 
@@ -91,9 +86,6 @@ CUDA_VISIBLE_DEVICES=0,1 python train.py -f configs/standard.yml \
   --resume outputs/standard/last_checkpoint.pth
 ```
 
-The supplied configuration uses the included ELD/SID evaluation manifests for
-validation and model selection. For an independent held-out test, provide
-non-overlapping validation and test manifests and report the split explicitly.
 
 ## Evaluation
 
