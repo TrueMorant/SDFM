@@ -39,7 +39,7 @@ def augment(value, mode):
 
 
 class FrameStore:
-    """Per-process bounded mmap cache of packed sensor DN; no template estimation."""
+
 
     def __init__(self, cache_dir=None, max_open=8):
         self.cache_dir = Path(cache_dir) if cache_dir else None

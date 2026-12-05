@@ -1,0 +1,323 @@
+{
+  "version": "readme-pipeline-release",
+  "reference_selection": "first filename-sorted ARW per ISO; index 0",
+  "references": [
+    {
+      "iso": 50,
+      "index": 0,
+      "path": "dark_frames/ISO50/DSC00109.ARW"
+    },
+    {
+      "iso": 64,
+      "index": 0,
+      "path": "dark_frames/ISO64/DSC00004.ARW"
+    },
+    {
+      "iso": 80,
+      "index": 0,
+      "path": "dark_frames/ISO80/DSC00287.ARW"
+    },
+    {
+      "iso": 100,
+      "index": 0,
+      "path": "dark_frames/ISO100/DSC00570.ARW"
+    },
+    {
+      "iso": 125,
+      "index": 0,
+      "path": "dark_frames/ISO125/DSC00855.ARW"
+    },
+    {
+      "iso": 160,
+      "index": 0,
+      "path": "dark_frames/ISO160/DSC01140.ARW"
+    },
+    {
+      "iso": 200,
+      "index": 0,
+      "path": "dark_frames/ISO200/DSC01339.ARW"
+    },
+    {
+      "iso": 250,
+      "index": 0,
+      "path": "dark_frames/ISO250/DSC01714.ARW"
+    },
+    {
+      "iso": 320,
+      "index": 0,
+      "path": "dark_frames/ISO320/DSC01834.ARW"
+    },
+    {
+      "iso": 400,
+      "index": 0,
+      "path": "dark_frames/ISO400/DSC01954.ARW"
+    },
+    {
+      "iso": 500,
+      "index": 0,
+      "path": "dark_frames/ISO500/DSC00801.ARW"
+    },
+    {
+      "iso": 640,
+      "index": 0,
+      "path": "dark_frames/ISO640/DSC01345.ARW"
+    },
+    {
+      "iso": 800,
+      "index": 0,
+      "path": "dark_frames/ISO800/DSC00521.ARW"
+    },
+    {
+      "iso": 1000,
+      "index": 0,
+      "path": "dark_frames/ISO1000/DSC01628.ARW"
+    },
+    {
+      "iso": 1250,
+      "index": 0,
+      "path": "dark_frames/ISO1250/DSC02693.ARW"
+    },
+    {
+      "iso": 1600,
+      "index": 0,
+      "path": "dark_frames/ISO1600/DSC02821.ARW"
+    },
+    {
+      "iso": 2000,
+      "index": 0,
+      "path": "dark_frames/ISO2000/DSC03196.ARW"
+    },
+    {
+      "iso": 2500,
+      "index": 0,
+      "path": "dark_frames/ISO2500/DSC03316.ARW"
+    },
+    {
+      "iso": 3200,
+      "index": 0,
+      "path": "dark_frames/ISO3200/DSC03437.ARW"
+    },
+    {
+      "iso": 4000,
+      "index": 0,
+      "path": "dark_frames/ISO4000/DSC03558.ARW"
+    },
+    {
+      "iso": 5000,
+      "index": 0,
+      "path": "dark_frames/ISO5000/DSC03933.ARW"
+    },
+    {
+      "iso": 6400,
+      "index": 0,
+      "path": "dark_frames/ISO6400/DSC04053.ARW"
+    },
+    {
+      "iso": 8000,
+      "index": 0,
+      "path": "dark_frames/ISO8000/DSC04173.ARW"
+    },
+    {
+      "iso": 10000,
+      "index": 0,
+      "path": "dark_frames/ISO10000/DSC04293.ARW"
+    },
+    {
+      "iso": 12800,
+      "index": 0,
+      "path": "dark_frames/ISO12800/DSC04668.ARW"
+    },
+    {
+      "iso": 16000,
+      "index": 0,
+      "path": "dark_frames/ISO16000/DSC04788.ARW"
+    },
+    {
+      "iso": 20000,
+      "index": 0,
+      "path": "dark_frames/ISO20000/DSC04908.ARW"
+    },
+    {
+      "iso": 25600,
+      "index": 0,
+      "path": "dark_frames/ISO25600/DSC05028.ARW"
+    }
+  ],
+  "copied_assets": {
+    "archs/ELD_models.py": {
+      "bytes": 13760,
+      "sha256": "fc69a8bab051dd5d130b0ecacdc681c58723e6929a3b7584d23cef100ca5b9bd"
+    },
+    "archs/__init__.py": {
+      "bytes": 493,
+      "sha256": "f6a90a479bc528e185bc07dcaf489f615a3fe46579eb3b936bae89e2aabbd920"
+    },
+    "archs/modules.py": {
+      "bytes": 9567,
+      "sha256": "3ebc92c41f22eef20c097b6732769f191822abb39afb9ab2aa53e1f4e3542b1f"
+    },
+    "checkpoints/SonyA7S2/paper_SonyA7S2_best_model.pth": {
+      "bytes": 31057358,
+      "sha256": "2de40bb9ecd7b08f7882ee8e4e1b572969db6b4746639cd423fe770a51906286"
+    },
+    "dark_frames/ISO100/DSC00570.ARW": {
+      "bytes": 24597504,
+      "sha256": "96a7ef14ee21e52f79391a3206384dfa4156f3710c1e532e8f663bfef491fb1d"
+    },
+    "dark_frames/ISO1000/DSC01628.ARW": {
+      "bytes": 24626176,
+      "sha256": "e1c0ecb79d7843a2f62b3bbee374a5a0a847ff6ceb0a530c8534b391f158a0f9"
+    },
+    "dark_frames/ISO10000/DSC04293.ARW": {
+      "bytes": 24753152,
+      "sha256": "d21c0a49359f14a59e10ab0b28bc5f792463887e2589d3475fa6c6e25e068d08"
+    },
+    "dark_frames/ISO125/DSC00855.ARW": {
+      "bytes": 24597504,
+      "sha256": "5d2822a248731afce58d6f54104a999bdd2326d91b5255087b1c3fb55d67ea25"
+    },
+    "dark_frames/ISO1250/DSC02693.ARW": {
+      "bytes": 24650752,
+      "sha256": "dc8b45a3a7121eb3dfbb4b8ae33dac48ae7b0f8c81167c5e43a1b367526bfc25"
+    },
+    "dark_frames/ISO12800/DSC04668.ARW": {
+      "bytes": 24761344,
+      "sha256": "db8df94dba192ae377dd9468f9fc53db95d7bbad41bab4819685994ce7d045cc"
+    },
+    "dark_frames/ISO160/DSC01140.ARW": {
+      "bytes": 24613888,
+      "sha256": "c10d966bef2a95f03023f2e135524b368dca0f925b686818d9cd5006186ee8e0"
+    },
+    "dark_frames/ISO1600/DSC02821.ARW": {
+      "bytes": 24699904,
+      "sha256": "793c1d1a2b56c6764f794cd0815911e93d6f0e4ee1426a3195433a4fa1529b08"
+    },
+    "dark_frames/ISO16000/DSC04788.ARW": {
+      "bytes": 24806400,
+      "sha256": "12a02a8674f982b988b0f929a23a8c825a39cdb0f273261adc210c2266d81798"
+    },
+    "dark_frames/ISO200/DSC01339.ARW": {
+      "bytes": 24613888,
+      "sha256": "540f7575c7a08730d4c8a8d741be7f3f601939e171447569c6fd264953311813"
+    },
+    "dark_frames/ISO2000/DSC03196.ARW": {
+      "bytes": 24626176,
+      "sha256": "51bc30efaf9205de7fb1191e241f14a65b78e10af9994f8db4847398333d84ef"
+    },
+    "dark_frames/ISO20000/DSC04908.ARW": {
+      "bytes": 24851968,
+      "sha256": "f6763e756115adc7145a91cebbd24524e8152de68c61c4420ffca8263bfd9153"
+    },
+    "dark_frames/ISO250/DSC01714.ARW": {
+      "bytes": 24617984,
+      "sha256": "e956514a07b92b219e28b8283ec063e5e4c8131383cf0965c767b4564704cf49"
+    },
+    "dark_frames/ISO2500/DSC03316.ARW": {
+      "bytes": 24630272,
+      "sha256": "6a2ed01b35c6f5f49811bb74e1f7d0dbd9e8eec8b1ad382924a85e98009a107c"
+    },
+    "dark_frames/ISO25600/DSC05028.ARW": {
+      "bytes": 24901120,
+      "sha256": "acbc52195571089b24a953a8013ab7ba22e63bab2c61317d4d583dd05b4012d1"
+    },
+    "dark_frames/ISO320/DSC01834.ARW": {
+      "bytes": 24617984,
+      "sha256": "d94edd28fc459e87da5f152d6bca6ab653496d4af3a2aa5579a5f291534bad22"
+    },
+    "dark_frames/ISO3200/DSC03437.ARW": {
+      "bytes": 24642560,
+      "sha256": "478ce62089566d3892c7d8a0fb30f519cda55654911f18583b3b975d296627a8"
+    },
+    "dark_frames/ISO400/DSC01954.ARW": {
+      "bytes": 24617984,
+      "sha256": "b91082554730c7409371c348a4f5e4d42754e01d5c5a20748d0597fc044e6316"
+    },
+    "dark_frames/ISO4000/DSC03558.ARW": {
+      "bytes": 24650752,
+      "sha256": "31ef610ebb3fbfd4066b2366f5d01f906da7b3492d72a1dc636099eda7d9165f"
+    },
+    "dark_frames/ISO50/DSC00109.ARW": {
+      "bytes": 24597504,
+      "sha256": "fe43120bdbf15f4555c59e752ac3337ad64ad885ee7f0b1f5eff2d33aa63af52"
+    },
+    "dark_frames/ISO500/DSC00801.ARW": {
+      "bytes": 24617984,
+      "sha256": "f25bac6e80278ac71d73e7a3b488a9442161462be8286eac6f4afe8f721feef7"
+    },
+    "dark_frames/ISO5000/DSC03933.ARW": {
+      "bytes": 24658944,
+      "sha256": "27d7a902cc58c06a99e5f1f6d63174bb4c70d77384a9f24f537bd2c7a073894f"
+    },
+    "dark_frames/ISO64/DSC00004.ARW": {
+      "bytes": 24597504,
+      "sha256": "cf24e0a6f029d2824a1b1c60ad64f695114d89497d315b05f5c83fa66c0fd8d7"
+    },
+    "dark_frames/ISO640/DSC01345.ARW": {
+      "bytes": 24622080,
+      "sha256": "4aaf14086cb1652bb9fccb16a09a50e748fe8b2590fcf2a7d4f9da5bec6c0a95"
+    },
+    "dark_frames/ISO6400/DSC04053.ARW": {
+      "bytes": 24671232,
+      "sha256": "d20824a6592cdb25350b72bcafd8e37334014b0a3c1be06527400de1bd2e73df"
+    },
+    "dark_frames/ISO80/DSC00287.ARW": {
+      "bytes": 24613888,
+      "sha256": "c90de226a17521798fd22c3a0136ab76ceab57d02abc1080e7761c458e680928"
+    },
+    "dark_frames/ISO800/DSC00521.ARW": {
+      "bytes": 24630272,
+      "sha256": "fd83b49c930fdbf3b3a6bb8bfca9c39c620f2faee2b7efcd1776daacabc00f6b"
+    },
+    "dark_frames/ISO8000/DSC04173.ARW": {
+      "bytes": 24699904,
+      "sha256": "4e528305621c19eba3ef9ef2191ca83cef55f0f2dce816e9235081998b0e64eb"
+    },
+    "dark_frames/camera_hot_parameters.npz": {
+      "bytes": 90706,
+      "sha256": "045887a36c79d4487de0c61b761acda7ac3f09b6811810c9a1a82d1d5a269d28"
+    },
+    "evaluate.py": {
+      "bytes": 4208,
+      "sha256": "15269074f27caec335fc9e29bcf5a450204a6d1750bdf66bec92713abe5bbaa1"
+    },
+    "inference.py": {
+      "bytes": 11569,
+      "sha256": "e108026980f971e5a45879ea4adb28023372e606de186cf126f88c9e574a30eb"
+    },
+    "infos/ELD_SonyA7S2.info": {
+      "bytes": 12052,
+      "sha256": "55b160d2e689e3b6104459737cc9c0fe8a2a0babea5bc7e248474698ea710f6d"
+    },
+    "infos/SID_evaltest.info": {
+      "bytes": 14141,
+      "sha256": "58a51a82f80ee323e30c7ab1927438da0a4f6bae578db45cfa62b7085edce59c"
+    },
+    "requirements.txt": {
+      "bytes": 69,
+      "sha256": "223dd5ce4adf0f0eae1edc3c38bf8dfa6d4c4e1348f7607ce775f6cd13372626"
+    }
+  },
+  "reference_count": 28,
+  "source_assets_modified": true,
+  "verification": {
+    "python_syntax_checked": true,
+    "training_tests_passed": 12,
+    "cpu_smoke_shapes": [
+      [
+        4,
+        64,
+        80
+      ],
+      [
+        4,
+        72,
+        88
+      ]
+    ],
+    "cpu_smoke_network_calls_per_image": 4,
+    "cpu_smoke_finite_clipped_output": true,
+    "full_189_image_evaluation_run": false
+  },
+  "parameter_archive_path": "dark_frames/camera_hot_parameters.npz",
+  "parameter_archive_sha256": "045887a36c79d4487de0c61b761acda7ac3f09b6811810c9a1a82d1d5a269d28"
+}

@@ -1,4 +1,3 @@
-"""AIR/Div sampling with Div reusing the nearest-interval weights."""
 
 from dataclasses import dataclass
 

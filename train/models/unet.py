@@ -1,4 +1,4 @@
-"""SID U-Net with parameter names compatible with the original denoiser."""
+
 
 import torch
 from torch import nn
