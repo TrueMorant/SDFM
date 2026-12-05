@@ -161,7 +161,7 @@ If you find this work useful in your research, please cite:
 ```bibtex
 @inproceedings{SDFM,
   title     = {Subtraction over Calibration: Rethinking Sensor Noise Modeling for Extreme Low-Light Photography},
-  author    = {Zhang, Fangzhou and Cao, Yue and Zhang, Liguo and Li, Sizhao and Zhang, Yu and Chen, Zhenghao and Zhou, Wei},
+  author    = {Guo, Jiarui and Cao, Yue and Zhang, Liguo and Li, Sizhao and Zhang, Yu and Chen, Zhenghao and Zhou, Wei},
   booktitle = {AAAI Conference on Artificial Intelligence (AAAI)},
   year      = {2027}
 }
