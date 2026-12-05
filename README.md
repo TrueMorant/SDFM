@@ -105,7 +105,7 @@ python train.py -f configs/standard.yml \
 
 ### Evaluation
 
-**Pretrained model.** Run from the repository root using the included checkpoint, same-ISO reference frames, and correction parameters:
+**Pretrained model.** Run from the repository root using the included checkpoint and same-ISO reference frames:
 
 ```bash
 python test/evaluate.py \
@@ -125,7 +125,7 @@ python evaluate.py -f configs/standard.yml \
   --device cuda
 ```
 
-The two entries have different inference implementations. The independent `test/` entry includes parameterized corrections in addition to four-flip averaging; `train/evaluate.py` uses single-stage inference with optional four-flip averaging. The released training recipe also includes additional read and row noise. See [implementation notes](docs/usage.md#implementation-notes) before comparing results.
+The two entries use different inference implementations and should be reported separately. Both support four-flip averaging. The released training recipe includes additional read and row noise. See [implementation notes](docs/usage.md#implementation-notes) before comparing results.
 
 ## Code Structure
 
@@ -146,7 +146,7 @@ The two entries have different inference implementations. The independent `test/
 └── test/
     ├── archs/                  # Pretrained-model architecture
     ├── checkpoints/SonyA7S2/   # Included denoiser checkpoint
-    ├── dark_frames/            # 28 references and correction parameters
+    ├── dark_frames/            # Same-ISO reference dark frames
     ├── infos/                  # SID/ELD evaluation indexes
     ├── inference.py
     └── evaluate.py

@@ -145,10 +145,9 @@ The dataset parent must contain `SID/` and `ELD/`. Default assets are:
 
 - Checkpoint: `test/checkpoints/SonyA7S2/paper_SonyA7S2_best_model.pth`.
 - References: the first filename-sorted ARW in each `test/dark_frames/ISO*/` directory.
-- Correction parameters: `camera_hot_parameters.npz` inside the selected dark-frame root, checked against the SHA256 expected by `test/inference.py`.
 - Evaluation records: `test/infos/ELD_SonyA7S2.info` and `test/infos/SID_evaltest.info`.
 
-Override locations using `--checkpoint`, `--dark-root`, and `--infos`. The output directory must not exist. The evaluator requires all 189 records, updates `progress.json`, and writes `metrics.json` with per-image and group scores, U-Net call counts, and asset hashes. Four U-Net calls are made per image, followed by the independent implementation's parameterized corrections.
+Override locations using `--checkpoint`, `--dark-root`, and `--infos`. The output directory must not exist. The evaluator requires all 189 records, updates `progress.json`, and writes `metrics.json` with per-image and group scores, U-Net call counts, and asset hashes. Four U-Net calls are made per image.
 
 ### Newly trained model
 
@@ -175,7 +174,7 @@ The pipeline image is cropped from Figure 1 of the supplied paper. It describes 
 - ISO samples are log-uniform within each adjacent ISO interval, with eight samples per interval per epoch, rather than a single global uniform ISO draw.
 - Div-DFR reuses the nearest-neighbor interval weights after selecting wider ISO anchors. Boundary intervals fall back to AIR-DFR, so the actual Div-DFR usage can be below the requested 0.5 rate.
 - Twenty dark frames yield 380 ordered differences per ISO. These combinations share frames and are not 380 independent samples.
-- Independent `test/` inference includes parameterized corrections after four-flip U-Net averaging. The `train/` evaluator does not include these corrections. Their protocols should be reported separately.
+- The independent `test/` evaluator and the `train/` evaluator use different inference implementations. Their protocols should be reported separately.
 - Dividing the complete input and clean target by `sqrt(2)` changes numerical scale. It does not improve input SNR or undo the extra reference noise.
 
 The repository's code and included assets alone do not establish reproduction of the paper's full training run or reported metrics. A complete experiment also needs the datasets, training dark frames, and a documented environment and evaluation protocol.

@@ -86,10 +86,10 @@ class Predictor:
         self.net.load_state_dict(torch.load(str(checkpoint),map_location='cpu'),strict=True)
         self.net.requires_grad_(False)
         self.calls = 0
-        self.TTA18 = self.dark_root / 'camera_hot_parameters.npz'
+        self.TTA18 = self.dark_root / 'inference.npz'
         payload = self.TTA18.read_bytes()
         if hashlib.sha256(payload).hexdigest() != TTA20:
-            raise ValueError('Correction parameter archive is damaged')
+            raise ValueError('Inference asset checksum mismatch')
         with np.load(io.BytesIO(payload), allow_pickle=False) as values:
             self.TTA13, self.TTA14, self.TTA15 = (
                 values[key] for key in ('feature_scale', 'condition_mean', 'condition_std'))

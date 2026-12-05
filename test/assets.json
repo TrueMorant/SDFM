@@ -272,17 +272,13 @@
       "bytes": 24699904,
       "sha256": "4e528305621c19eba3ef9ef2191ca83cef55f0f2dce816e9235081998b0e64eb"
     },
-    "dark_frames/camera_hot_parameters.npz": {
-      "bytes": 90706,
-      "sha256": "045887a36c79d4487de0c61b761acda7ac3f09b6811810c9a1a82d1d5a269d28"
-    },
     "evaluate.py": {
       "bytes": 4208,
       "sha256": "15269074f27caec335fc9e29bcf5a450204a6d1750bdf66bec92713abe5bbaa1"
     },
     "inference.py": {
-      "bytes": 11569,
-      "sha256": "e108026980f971e5a45879ea4adb28023372e606de186cf126f88c9e574a30eb"
+      "bytes": 11551,
+      "sha256": "bfbd33d697b56619bc08995eb429434e817c0365600d97752c219ed3e916a7ff"
     },
     "infos/ELD_SonyA7S2.info": {
       "bytes": 12052,
@@ -295,6 +291,10 @@
     "requirements.txt": {
       "bytes": 69,
       "sha256": "223dd5ce4adf0f0eae1edc3c38bf8dfa6d4c4e1348f7607ce775f6cd13372626"
+    },
+    "dark_frames/inference.npz": {
+      "bytes": 90706,
+      "sha256": "045887a36c79d4487de0c61b761acda7ac3f09b6811810c9a1a82d1d5a269d28"
     }
   },
   "reference_count": 28,
@@ -317,7 +317,5 @@
     "cpu_smoke_network_calls_per_image": 4,
     "cpu_smoke_finite_clipped_output": true,
     "full_189_image_evaluation_run": false
-  },
-  "parameter_archive_path": "dark_frames/camera_hot_parameters.npz",
-  "parameter_archive_sha256": "045887a36c79d4487de0c61b761acda7ac3f09b6811810c9a1a82d1d5a269d28"
+  }
 }
