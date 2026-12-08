@@ -1,0 +1,1034 @@
+[
+  {
+    "name": "20005_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/20005_00_10s.ARW",
+    "short": "SID/Sony/short/20005_00_0.1s.ARW"
+  },
+  {
+    "name": "20007_[100]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 100,
+    "long": "SID/Sony/long/20007_00_10s.ARW",
+    "short": "SID/Sony/short/20007_00_0.1s.ARW"
+  },
+  {
+    "name": "20008_[100]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 100,
+    "long": "SID/Sony/long/20008_00_10s.ARW",
+    "short": "SID/Sony/short/20008_00_0.1s.ARW"
+  },
+  {
+    "name": "20020_[100]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 100,
+    "long": "SID/Sony/long/20020_00_10s.ARW",
+    "short": "SID/Sony/short/20020_00_0.1s.ARW"
+  },
+  {
+    "name": "20025_[100]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 100,
+    "long": "SID/Sony/long/20025_00_10s.ARW",
+    "short": "SID/Sony/short/20025_00_0.1s.ARW"
+  },
+  {
+    "name": "20061_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/20061_00_10s.ARW",
+    "short": "SID/Sony/short/20061_00_0.1s.ARW"
+  },
+  {
+    "name": "20188_[100]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 100,
+    "long": "SID/Sony/long/20188_00_10s.ARW",
+    "short": "SID/Sony/short/20188_00_0.1s.ARW"
+  },
+  {
+    "name": "20201_[100]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 100,
+    "long": "SID/Sony/long/20201_00_10s.ARW",
+    "short": "SID/Sony/short/20201_00_0.1s.ARW"
+  },
+  {
+    "name": "20208_[100]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 100,
+    "long": "SID/Sony/long/20208_00_10s.ARW",
+    "short": "SID/Sony/short/20208_00_0.1s.ARW"
+  },
+  {
+    "name": "20210_[100]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 100,
+    "long": "SID/Sony/long/20210_00_10s.ARW",
+    "short": "SID/Sony/short/20210_00_0.1s.ARW"
+  },
+  {
+    "name": "20211_[100]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 100,
+    "long": "SID/Sony/long/20211_00_10s.ARW",
+    "short": "SID/Sony/short/20211_00_0.1s.ARW"
+  },
+  {
+    "name": "10003_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10003_00_10s.ARW",
+    "short": "SID/Sony/short/10003_00_0.1s.ARW"
+  },
+  {
+    "name": "10006_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10006_00_10s.ARW",
+    "short": "SID/Sony/short/10006_00_0.1s.ARW"
+  },
+  {
+    "name": "10011_[100]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 100,
+    "long": "SID/Sony/long/10011_00_10s.ARW",
+    "short": "SID/Sony/short/10011_00_0.1s.ARW"
+  },
+  {
+    "name": "10016_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10016_00_10s.ARW",
+    "short": "SID/Sony/short/10016_00_0.1s.ARW"
+  },
+  {
+    "name": "10022_[100]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 100,
+    "long": "SID/Sony/long/10022_00_10s.ARW",
+    "short": "SID/Sony/short/10022_00_0.1s.ARW"
+  },
+  {
+    "name": "10030_[100]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 100,
+    "long": "SID/Sony/long/10030_00_10s.ARW",
+    "short": "SID/Sony/short/10030_00_0.1s.ARW"
+  },
+  {
+    "name": "10032_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10032_00_10s.ARW",
+    "short": "SID/Sony/short/10032_00_0.1s.ARW"
+  },
+  {
+    "name": "10034_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10034_00_10s.ARW",
+    "short": "SID/Sony/short/10034_00_0.1s.ARW"
+  },
+  {
+    "name": "10035_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10035_00_10s.ARW",
+    "short": "SID/Sony/short/10035_00_0.1s.ARW"
+  },
+  {
+    "name": "10040_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10040_00_10s.ARW",
+    "short": "SID/Sony/short/10040_00_0.1s.ARW"
+  },
+  {
+    "name": "10045_[100]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 100,
+    "long": "SID/Sony/long/10045_00_10s.ARW",
+    "short": "SID/Sony/short/10045_00_0.1s.ARW"
+  },
+  {
+    "name": "10054_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10054_00_10s.ARW",
+    "short": "SID/Sony/short/10054_00_0.1s.ARW"
+  },
+  {
+    "name": "10055_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10055_00_10s.ARW",
+    "short": "SID/Sony/short/10055_00_0.1s.ARW"
+  },
+  {
+    "name": "10068_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10068_00_10s.ARW",
+    "short": "SID/Sony/short/10068_00_0.1s.ARW"
+  },
+  {
+    "name": "10069_[100]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 100,
+    "long": "SID/Sony/long/10069_00_10s.ARW",
+    "short": "SID/Sony/short/10069_00_0.1s.ARW"
+  },
+  {
+    "name": "10178_[100]",
+    "dataset": "SID",
+    "iso": 800,
+    "ratio": 100,
+    "long": "SID/Sony/long/10178_00_10s.ARW",
+    "short": "SID/Sony/short/10178_00_0.1s.ARW"
+  },
+  {
+    "name": "10185_[100]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10185_00_10s.ARW",
+    "short": "SID/Sony/short/10185_00_0.1s.ARW"
+  },
+  {
+    "name": "10187_[100]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10187_00_10s.ARW",
+    "short": "SID/Sony/short/10187_00_0.1s.ARW"
+  },
+  {
+    "name": "10191_[100]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10191_00_10s.ARW",
+    "short": "SID/Sony/short/10191_00_0.1s.ARW"
+  },
+  {
+    "name": "10192_[100]",
+    "dataset": "SID",
+    "iso": 2500,
+    "ratio": 100,
+    "long": "SID/Sony/long/10192_00_10s.ARW",
+    "short": "SID/Sony/short/10192_00_0.1s.ARW"
+  },
+  {
+    "name": "10193_[100]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 100,
+    "long": "SID/Sony/long/10193_00_10s.ARW",
+    "short": "SID/Sony/short/10193_00_0.1s.ARW"
+  },
+  {
+    "name": "10198_[100]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 100,
+    "long": "SID/Sony/long/10198_00_10s.ARW",
+    "short": "SID/Sony/short/10198_00_0.1s.ARW"
+  },
+  {
+    "name": "10199_[100]",
+    "dataset": "SID",
+    "iso": 6400,
+    "ratio": 100,
+    "long": "SID/Sony/long/10199_00_10s.ARW",
+    "short": "SID/Sony/short/10199_00_0.1s.ARW"
+  },
+  {
+    "name": "10203_[100]",
+    "dataset": "SID",
+    "iso": 4000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10203_00_10s.ARW",
+    "short": "SID/Sony/short/10203_00_0.1s.ARW"
+  },
+  {
+    "name": "10213_[100]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 100,
+    "long": "SID/Sony/long/10213_00_10s.ARW",
+    "short": "SID/Sony/short/10213_00_0.1s.ARW"
+  },
+  {
+    "name": "10217_[100]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10217_00_10s.ARW",
+    "short": "SID/Sony/short/10217_00_0.1s.ARW"
+  },
+  {
+    "name": "10226_[100]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10226_00_10s.ARW",
+    "short": "SID/Sony/short/10226_00_0.1s.ARW"
+  },
+  {
+    "name": "10227_[100]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 100,
+    "long": "SID/Sony/long/10227_00_10s.ARW",
+    "short": "SID/Sony/short/10227_00_0.1s.ARW"
+  },
+  {
+    "name": "10228_[100]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 100,
+    "long": "SID/Sony/long/10228_00_10s.ARW",
+    "short": "SID/Sony/short/10228_00_0.1s.ARW"
+  },
+  {
+    "name": "20005_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/20005_00_10s.ARW",
+    "short": "SID/Sony/short/20005_00_0.04s.ARW"
+  },
+  {
+    "name": "20007_[250]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 250,
+    "long": "SID/Sony/long/20007_00_10s.ARW",
+    "short": "SID/Sony/short/20007_00_0.04s.ARW"
+  },
+  {
+    "name": "20008_[250]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 250,
+    "long": "SID/Sony/long/20008_00_10s.ARW",
+    "short": "SID/Sony/short/20008_00_0.04s.ARW"
+  },
+  {
+    "name": "20020_[250]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 250,
+    "long": "SID/Sony/long/20020_00_10s.ARW",
+    "short": "SID/Sony/short/20020_00_0.04s.ARW"
+  },
+  {
+    "name": "20025_[250]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 250,
+    "long": "SID/Sony/long/20025_00_10s.ARW",
+    "short": "SID/Sony/short/20025_00_0.04s.ARW"
+  },
+  {
+    "name": "20061_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/20061_00_10s.ARW",
+    "short": "SID/Sony/short/20061_00_0.04s.ARW"
+  },
+  {
+    "name": "20188_[250]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 250,
+    "long": "SID/Sony/long/20188_00_10s.ARW",
+    "short": "SID/Sony/short/20188_00_0.04s.ARW"
+  },
+  {
+    "name": "20201_[250]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 250,
+    "long": "SID/Sony/long/20201_00_10s.ARW",
+    "short": "SID/Sony/short/20201_00_0.04s.ARW"
+  },
+  {
+    "name": "20208_[250]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 250,
+    "long": "SID/Sony/long/20208_00_10s.ARW",
+    "short": "SID/Sony/short/20208_00_0.04s.ARW"
+  },
+  {
+    "name": "20210_[250]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 250,
+    "long": "SID/Sony/long/20210_00_10s.ARW",
+    "short": "SID/Sony/short/20210_00_0.04s.ARW"
+  },
+  {
+    "name": "20211_[250]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 250,
+    "long": "SID/Sony/long/20211_00_10s.ARW",
+    "short": "SID/Sony/short/20211_00_0.04s.ARW"
+  },
+  {
+    "name": "10003_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10003_00_10s.ARW",
+    "short": "SID/Sony/short/10003_00_0.04s.ARW"
+  },
+  {
+    "name": "10006_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10006_00_10s.ARW",
+    "short": "SID/Sony/short/10006_00_0.04s.ARW"
+  },
+  {
+    "name": "10011_[250]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 250,
+    "long": "SID/Sony/long/10011_00_10s.ARW",
+    "short": "SID/Sony/short/10011_00_0.04s.ARW"
+  },
+  {
+    "name": "10016_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10016_00_10s.ARW",
+    "short": "SID/Sony/short/10016_00_0.04s.ARW"
+  },
+  {
+    "name": "10022_[250]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 250,
+    "long": "SID/Sony/long/10022_00_10s.ARW",
+    "short": "SID/Sony/short/10022_00_0.04s.ARW"
+  },
+  {
+    "name": "10030_[250]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 250,
+    "long": "SID/Sony/long/10030_00_10s.ARW",
+    "short": "SID/Sony/short/10030_00_0.04s.ARW"
+  },
+  {
+    "name": "10032_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10032_00_10s.ARW",
+    "short": "SID/Sony/short/10032_00_0.04s.ARW"
+  },
+  {
+    "name": "10034_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10034_00_10s.ARW",
+    "short": "SID/Sony/short/10034_00_0.04s.ARW"
+  },
+  {
+    "name": "10035_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10035_00_10s.ARW",
+    "short": "SID/Sony/short/10035_00_0.04s.ARW"
+  },
+  {
+    "name": "10040_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10040_00_10s.ARW",
+    "short": "SID/Sony/short/10040_00_0.04s.ARW"
+  },
+  {
+    "name": "10045_[250]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 250,
+    "long": "SID/Sony/long/10045_00_10s.ARW",
+    "short": "SID/Sony/short/10045_00_0.04s.ARW"
+  },
+  {
+    "name": "10054_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10054_00_10s.ARW",
+    "short": "SID/Sony/short/10054_00_0.04s.ARW"
+  },
+  {
+    "name": "10055_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10055_00_10s.ARW",
+    "short": "SID/Sony/short/10055_00_0.04s.ARW"
+  },
+  {
+    "name": "10068_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10068_00_10s.ARW",
+    "short": "SID/Sony/short/10068_00_0.04s.ARW"
+  },
+  {
+    "name": "10069_[250]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 250,
+    "long": "SID/Sony/long/10069_00_10s.ARW",
+    "short": "SID/Sony/short/10069_00_0.04s.ARW"
+  },
+  {
+    "name": "10178_[250]",
+    "dataset": "SID",
+    "iso": 800,
+    "ratio": 250,
+    "long": "SID/Sony/long/10178_00_10s.ARW",
+    "short": "SID/Sony/short/10178_00_0.04s.ARW"
+  },
+  {
+    "name": "10185_[250]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10185_00_10s.ARW",
+    "short": "SID/Sony/short/10185_00_0.04s.ARW"
+  },
+  {
+    "name": "10187_[250]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10187_00_10s.ARW",
+    "short": "SID/Sony/short/10187_00_0.04s.ARW"
+  },
+  {
+    "name": "10191_[250]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10191_00_10s.ARW",
+    "short": "SID/Sony/short/10191_00_0.04s.ARW"
+  },
+  {
+    "name": "10192_[250]",
+    "dataset": "SID",
+    "iso": 2500,
+    "ratio": 250,
+    "long": "SID/Sony/long/10192_00_10s.ARW",
+    "short": "SID/Sony/short/10192_00_0.04s.ARW"
+  },
+  {
+    "name": "10193_[250]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 250,
+    "long": "SID/Sony/long/10193_00_10s.ARW",
+    "short": "SID/Sony/short/10193_00_0.04s.ARW"
+  },
+  {
+    "name": "10198_[250]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 250,
+    "long": "SID/Sony/long/10198_00_10s.ARW",
+    "short": "SID/Sony/short/10198_00_0.04s.ARW"
+  },
+  {
+    "name": "10199_[250]",
+    "dataset": "SID",
+    "iso": 6400,
+    "ratio": 250,
+    "long": "SID/Sony/long/10199_00_10s.ARW",
+    "short": "SID/Sony/short/10199_00_0.04s.ARW"
+  },
+  {
+    "name": "10203_[250]",
+    "dataset": "SID",
+    "iso": 4000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10203_00_10s.ARW",
+    "short": "SID/Sony/short/10203_00_0.04s.ARW"
+  },
+  {
+    "name": "10213_[250]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 250,
+    "long": "SID/Sony/long/10213_00_10s.ARW",
+    "short": "SID/Sony/short/10213_00_0.04s.ARW"
+  },
+  {
+    "name": "10217_[250]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10217_00_10s.ARW",
+    "short": "SID/Sony/short/10217_00_0.04s.ARW"
+  },
+  {
+    "name": "10226_[250]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10226_00_10s.ARW",
+    "short": "SID/Sony/short/10226_00_0.04s.ARW"
+  },
+  {
+    "name": "10227_[250]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 250,
+    "long": "SID/Sony/long/10227_00_10s.ARW",
+    "short": "SID/Sony/short/10227_00_0.04s.ARW"
+  },
+  {
+    "name": "10228_[250]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 250,
+    "long": "SID/Sony/long/10228_00_10s.ARW",
+    "short": "SID/Sony/short/10228_00_0.04s.ARW"
+  },
+  {
+    "name": "20079_[300]",
+    "dataset": "SID",
+    "iso": 1000,
+    "ratio": 300,
+    "long": "SID/Sony/long/20079_00_30s.ARW",
+    "short": "SID/Sony/short/20079_00_0.1s.ARW"
+  },
+  {
+    "name": "20080_[300]",
+    "dataset": "SID",
+    "iso": 640,
+    "ratio": 300,
+    "long": "SID/Sony/long/20080_00_30s.ARW",
+    "short": "SID/Sony/short/20080_00_0.1s.ARW"
+  },
+  {
+    "name": "20089_[300]",
+    "dataset": "SID",
+    "iso": 1250,
+    "ratio": 300,
+    "long": "SID/Sony/long/20089_00_30s.ARW",
+    "short": "SID/Sony/short/20089_00_0.1s.ARW"
+  },
+  {
+    "name": "20107_[300]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 300,
+    "long": "SID/Sony/long/20107_00_30s.ARW",
+    "short": "SID/Sony/short/20107_00_0.1s.ARW"
+  },
+  {
+    "name": "20115_[300]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 300,
+    "long": "SID/Sony/long/20115_00_30s.ARW",
+    "short": "SID/Sony/short/20115_00_0.1s.ARW"
+  },
+  {
+    "name": "20120_[300]",
+    "dataset": "SID",
+    "iso": 1250,
+    "ratio": 300,
+    "long": "SID/Sony/long/20120_00_30s.ARW",
+    "short": "SID/Sony/short/20120_00_0.1s.ARW"
+  },
+  {
+    "name": "20147_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/20147_00_30s.ARW",
+    "short": "SID/Sony/short/20147_00_0.1s.ARW"
+  },
+  {
+    "name": "20153_[300]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 300,
+    "long": "SID/Sony/long/20153_00_30s.ARW",
+    "short": "SID/Sony/short/20153_00_0.1s.ARW"
+  },
+  {
+    "name": "20177_[300]",
+    "dataset": "SID",
+    "iso": 64,
+    "ratio": 300,
+    "long": "SID/Sony/long/20177_00_30s.ARW",
+    "short": "SID/Sony/short/20177_00_0.1s.ARW"
+  },
+  {
+    "name": "20188_[300]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 300,
+    "long": "SID/Sony/long/20188_00_10s.ARW",
+    "short": "SID/Sony/short/20188_00_0.033s.ARW"
+  },
+  {
+    "name": "20201_[300]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 300,
+    "long": "SID/Sony/long/20201_00_10s.ARW",
+    "short": "SID/Sony/short/20201_00_0.033s.ARW"
+  },
+  {
+    "name": "20208_[300]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 300,
+    "long": "SID/Sony/long/20208_00_10s.ARW",
+    "short": "SID/Sony/short/20208_00_0.033s.ARW"
+  },
+  {
+    "name": "20210_[300]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 300,
+    "long": "SID/Sony/long/20210_00_10s.ARW",
+    "short": "SID/Sony/short/20210_00_0.033s.ARW"
+  },
+  {
+    "name": "20211_[300]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 300,
+    "long": "SID/Sony/long/20211_00_10s.ARW",
+    "short": "SID/Sony/short/20211_00_0.033s.ARW"
+  },
+  {
+    "name": "10074_[300]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 300,
+    "long": "SID/Sony/long/10074_00_30s.ARW",
+    "short": "SID/Sony/short/10074_00_0.1s.ARW"
+  },
+  {
+    "name": "10077_[300]",
+    "dataset": "SID",
+    "iso": 1000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10077_00_30s.ARW",
+    "short": "SID/Sony/short/10077_00_0.1s.ARW"
+  },
+  {
+    "name": "10082_[300]",
+    "dataset": "SID",
+    "iso": 640,
+    "ratio": 300,
+    "long": "SID/Sony/long/10082_00_30s.ARW",
+    "short": "SID/Sony/short/10082_00_0.1s.ARW"
+  },
+  {
+    "name": "10087_[300]",
+    "dataset": "SID",
+    "iso": 2000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10087_00_30s.ARW",
+    "short": "SID/Sony/short/10087_00_0.1s.ARW"
+  },
+  {
+    "name": "10093_[300]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 300,
+    "long": "SID/Sony/long/10093_00_30s.ARW",
+    "short": "SID/Sony/short/10093_00_0.1s.ARW"
+  },
+  {
+    "name": "10101_[300]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 300,
+    "long": "SID/Sony/long/10101_00_30s.ARW",
+    "short": "SID/Sony/short/10101_00_0.1s.ARW"
+  },
+  {
+    "name": "10103_[300]",
+    "dataset": "SID",
+    "iso": 250,
+    "ratio": 300,
+    "long": "SID/Sony/long/10103_00_30s.ARW",
+    "short": "SID/Sony/short/10103_00_0.1s.ARW"
+  },
+  {
+    "name": "10105_[300]",
+    "dataset": "SID",
+    "iso": 2000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10105_00_30s.ARW",
+    "short": "SID/Sony/short/10105_00_0.1s.ARW"
+  },
+  {
+    "name": "10106_[300]",
+    "dataset": "SID",
+    "iso": 2000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10106_00_30s.ARW",
+    "short": "SID/Sony/short/10106_00_0.1s.ARW"
+  },
+  {
+    "name": "10111_[300]",
+    "dataset": "SID",
+    "iso": 1000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10111_00_30s.ARW",
+    "short": "SID/Sony/short/10111_00_0.1s.ARW"
+  },
+  {
+    "name": "10116_[300]",
+    "dataset": "SID",
+    "iso": 500,
+    "ratio": 300,
+    "long": "SID/Sony/long/10116_00_30s.ARW",
+    "short": "SID/Sony/short/10116_00_0.1s.ARW"
+  },
+  {
+    "name": "10125_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/10125_00_30s.ARW",
+    "short": "SID/Sony/short/10125_00_0.1s.ARW"
+  },
+  {
+    "name": "10126_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/10126_00_30s.ARW",
+    "short": "SID/Sony/short/10126_00_0.1s.ARW"
+  },
+  {
+    "name": "10139_[300]",
+    "dataset": "SID",
+    "iso": 320,
+    "ratio": 300,
+    "long": "SID/Sony/long/10139_00_30s.ARW",
+    "short": "SID/Sony/short/10139_00_0.1s.ARW"
+  },
+  {
+    "name": "10140_[300]",
+    "dataset": "SID",
+    "iso": 100,
+    "ratio": 300,
+    "long": "SID/Sony/long/10140_00_30s.ARW",
+    "short": "SID/Sony/short/10140_00_0.1s.ARW"
+  },
+  {
+    "name": "10162_[300]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 300,
+    "long": "SID/Sony/long/10162_00_30s.ARW",
+    "short": "SID/Sony/short/10162_00_0.1s.ARW"
+  },
+  {
+    "name": "10163_[300]",
+    "dataset": "SID",
+    "iso": 200,
+    "ratio": 300,
+    "long": "SID/Sony/long/10163_00_30s.ARW",
+    "short": "SID/Sony/short/10163_00_0.1s.ARW"
+  },
+  {
+    "name": "10167_[300]",
+    "dataset": "SID",
+    "iso": 64,
+    "ratio": 300,
+    "long": "SID/Sony/long/10167_00_30s.ARW",
+    "short": "SID/Sony/short/10167_00_0.1s.ARW"
+  },
+  {
+    "name": "10170_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/10170_00_30s.ARW",
+    "short": "SID/Sony/short/10170_00_0.1s.ARW"
+  },
+  {
+    "name": "10172_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/10172_00_30s.ARW",
+    "short": "SID/Sony/short/10172_00_0.1s.ARW"
+  },
+  {
+    "name": "10176_[300]",
+    "dataset": "SID",
+    "iso": 160,
+    "ratio": 300,
+    "long": "SID/Sony/long/10176_00_30s.ARW",
+    "short": "SID/Sony/short/10176_00_0.1s.ARW"
+  },
+  {
+    "name": "10178_[300]",
+    "dataset": "SID",
+    "iso": 800,
+    "ratio": 300,
+    "long": "SID/Sony/long/10178_00_10s.ARW",
+    "short": "SID/Sony/short/10178_00_0.033s.ARW"
+  },
+  {
+    "name": "10185_[300]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10185_00_10s.ARW",
+    "short": "SID/Sony/short/10185_00_0.033s.ARW"
+  },
+  {
+    "name": "10187_[300]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10187_00_10s.ARW",
+    "short": "SID/Sony/short/10187_00_0.033s.ARW"
+  },
+  {
+    "name": "10191_[300]",
+    "dataset": "SID",
+    "iso": 10000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10191_00_10s.ARW",
+    "short": "SID/Sony/short/10191_00_0.033s.ARW"
+  },
+  {
+    "name": "10192_[300]",
+    "dataset": "SID",
+    "iso": 2500,
+    "ratio": 300,
+    "long": "SID/Sony/long/10192_00_10s.ARW",
+    "short": "SID/Sony/short/10192_00_0.033s.ARW"
+  },
+  {
+    "name": "10193_[300]",
+    "dataset": "SID",
+    "iso": 1600,
+    "ratio": 300,
+    "long": "SID/Sony/long/10193_00_10s.ARW",
+    "short": "SID/Sony/short/10193_00_0.033s.ARW"
+  },
+  {
+    "name": "10198_[300]",
+    "dataset": "SID",
+    "iso": 25600,
+    "ratio": 300,
+    "long": "SID/Sony/long/10198_00_10s.ARW",
+    "short": "SID/Sony/short/10198_00_0.033s.ARW"
+  },
+  {
+    "name": "10199_[300]",
+    "dataset": "SID",
+    "iso": 6400,
+    "ratio": 300,
+    "long": "SID/Sony/long/10199_00_10s.ARW",
+    "short": "SID/Sony/short/10199_00_0.033s.ARW"
+  },
+  {
+    "name": "10203_[300]",
+    "dataset": "SID",
+    "iso": 4000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10203_00_10s.ARW",
+    "short": "SID/Sony/short/10203_00_0.033s.ARW"
+  },
+  {
+    "name": "10213_[300]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 300,
+    "long": "SID/Sony/long/10213_00_10s.ARW",
+    "short": "SID/Sony/short/10213_00_0.033s.ARW"
+  },
+  {
+    "name": "10217_[300]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10217_00_10s.ARW",
+    "short": "SID/Sony/short/10217_00_0.033s.ARW"
+  },
+  {
+    "name": "10226_[300]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10226_00_10s.ARW",
+    "short": "SID/Sony/short/10226_00_0.033s.ARW"
+  },
+  {
+    "name": "10227_[300]",
+    "dataset": "SID",
+    "iso": 8000,
+    "ratio": 300,
+    "long": "SID/Sony/long/10227_00_10s.ARW",
+    "short": "SID/Sony/short/10227_00_0.033s.ARW"
+  },
+  {
+    "name": "10228_[300]",
+    "dataset": "SID",
+    "iso": 12800,
+    "ratio": 300,
+    "long": "SID/Sony/long/10228_00_10s.ARW",
+    "short": "SID/Sony/short/10228_00_0.033s.ARW"
+  }
+]
