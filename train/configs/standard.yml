@@ -15,7 +15,7 @@ model:
   features: 32
 
 training:
-  seed: 2369861386
+  seed: 
   epochs: 2400
   learning_rate: 0.0002
   lr_peak_epoch: 10

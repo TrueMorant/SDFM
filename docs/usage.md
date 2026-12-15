@@ -100,7 +100,7 @@ Key standard parameters:
 | Dark frames per ISO | 20 |
 | Div-DFR request probability | 0.5 |
 | ISO samples per adjacent interval | 8 per epoch, log-uniform within each interval |
-| Validation / periodic model saving | Every 20 epochs |
+| Periodic model saving | Every 20 epochs |
 | Seed | 2369861386 |
 
 Reduce `patch_size`, `crops_per_image`, or `workers` if needed for local resource limits. Patch size must be a multiple of 16 and at least 16. The configuration loader restricts the dark-frame count to 20 and the Div-DFR probability to 0.5.
@@ -114,10 +114,8 @@ Default outputs are written to `train/outputs/standard/`:
 | `run_config.json` | Experiment configuration |
 | `dark_frame_manifest.json` | Actual selected dark-frame filenames |
 | `last_checkpoint.pth` | Model, optimizer, epoch, config, and random states |
-| `best_model.pth` | Model state with the highest validation selection score |
 | `model_eXXXX.pth` | Periodically saved model state |
 | `train_eXXXX.json` | Epoch loss, learning rate, branch fractions, and timing |
-| `eval_eXXXX.json` | Per-image and grouped validation scores |
 
 ```bash
 python train.py -f configs/standard.yml \
@@ -125,8 +123,6 @@ python train.py -f configs/standard.yml \
 ```
 
 Resuming requires exactly the saved configuration. An existing `last_checkpoint.pth` prevents accidental restart into the same output directory; resume or choose another relative output directory. RAW decoding caches are created under `train/outputs/cache/` as images are read and may consume substantial disk space.
-
-The validation selection score first averages the group PSNRs within each dataset, then averages the SID and ELD dataset scores. It is not a direct average over all 189 images.
 
 ## Evaluation
 
@@ -155,12 +151,12 @@ From `train/`:
 
 ```bash
 python evaluate.py -f configs/standard.yml \
-  --checkpoint outputs/standard/best_model.pth \
+  --checkpoint outputs/standard/model_e2400.pth \
   --output outputs/standard/test_metrics.json \
   --device cuda
 ```
 
-An existing metric file will not be overwritten. This entry uses the configured reference index within the first 20 frames (index 0 by default), subtracts the same-ISO reference, and applies `clip((noisy - dark) * ratio, -100, 1)` before inference.
+An existing metric file will not be overwritten. This entry subtracts the same-ISO reference and applies `clip((noisy - dark) * ratio, -100, 1)` before inference.
 
 The full input is divided by `sqrt(2)` and the prediction multiplied by `sqrt(2)`. With `evaluation.tta: true`, predictions from the original, horizontal flip, vertical flip, and both flips are averaged. Set it to `false` for one forward pass.
 
@@ -174,7 +170,6 @@ The pipeline image is cropped from Figure 1 of the supplied paper. It describes 
 - ISO samples are log-uniform within each adjacent ISO interval, with eight samples per interval per epoch, rather than a single global uniform ISO draw.
 - Div-DFR reuses the nearest-neighbor interval weights after selecting wider ISO anchors. Boundary intervals fall back to AIR-DFR, so the actual Div-DFR usage can be below the requested 0.5 rate.
 - Twenty dark frames yield 380 ordered differences per ISO. These combinations share frames and are not 380 independent samples.
-- The independent `test/` evaluator and the `train/` evaluator use different inference implementations. Their protocols should be reported separately.
 - Dividing the complete input and clean target by `sqrt(2)` changes numerical scale. It does not improve input SNR or undo the extra reference noise.
 
 The repository's code and included assets alone do not establish reproduction of the paper's full training run or reported metrics. A complete experiment also needs the datasets, training dark frames, and a documented environment and evaluation protocol.

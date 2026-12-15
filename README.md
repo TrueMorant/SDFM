@@ -118,12 +118,12 @@ The output directory must not already exist. This entry evaluates the full 189-i
 
 ```bash
 python evaluate.py -f configs/standard.yml \
-  --checkpoint outputs/standard/best_model.pth \
+  --checkpoint outputs/standard/model_e2400.pth \
   --output outputs/standard/test_metrics.json \
   --device cuda
 ```
 
-The two entries use different inference implementations and should be reported separately. Both support four-flip averaging. The released training recipe includes additional read and row noise. See [implementation notes](docs/usage.md#implementation-notes) before comparing results.
+Both evaluation entries support four-flip averaging. The released training recipe includes additional read and row noise. See [implementation notes](docs/usage.md#implementation-notes) before comparing results.
 
 ## Code Structure
 
